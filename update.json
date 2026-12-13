@@ -1,0 +1,15 @@
+{
+  "version_name": "2.7.8",
+  "version_code": 428,
+  "release_notes": "App version bumped to 2.7.8 (codename 428)",
+  "changelog": [
+    "🐾 Elastic bounce added to Dog Companion's falling animation",
+    "🎨 Fixed custom theme colours not applying (RGB accent was overriding preset themes)",
+    "🔊 Audio Focus (pause on other app audio) is now always on",
+    "📜 Fixed Recently Played / Video / Explore rows getting stuck instead of scrolling the page",
+    "🖥️ Improved landscape layout for the Lyrics/EQ/Sleep/Share/More action row",
+    "🚀 App version bumped to 2.7.8 (codename 428)"
+  ],
+  "apk_url": "https://github.com/Sandeepbedia/AB-Player-v2/releases/download/V2.7.8/ABPlayer-v2.7.8.apk",
+  "force_update": false
+}
